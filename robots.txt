@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://surajnayak-databahn.github.io/sitemap.xml
